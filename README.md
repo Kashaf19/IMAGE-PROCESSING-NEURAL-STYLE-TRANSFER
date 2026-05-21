@@ -17,20 +17,6 @@ This project explores **Neural Style Transfer (NST)** and various **image proces
 - **OpenCV** 👀  
 - **Matplotlib & NumPy** 📊  
 
-## 🔧 Installation  
-1. Clone this repository:  
-   ```bash
-   git clone https://github.com/yourusername/StyleTransfer_ImageProcessing.git
-   cd StyleTransfer_ImageProcessing
-   ```
-2. Install dependencies:  
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run the style transfer script:  
-   ```bash
-   python style_transfer.py --content content.jpg --style style.jpg
-   ```
 
 ## 💡 Future Improvements  
 - Real-time style transfer using GANs.  
