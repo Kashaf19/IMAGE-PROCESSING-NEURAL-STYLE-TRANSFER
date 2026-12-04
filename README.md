@@ -1,4 +1,4 @@
-# 🎨 Style Transfer & Image Processing  
+# 🎨 IMAGE PROCESSING & NEURAL STYLE TRANSFER 
 
 ## 📌 Overview  
 This project explores **Neural Style Transfer (NST)** and various **image processing techniques**, including **denoising, sharpening, color correction, and inpainting, cropping, concatenation, object detection, horizontal & verticall flip**. The goal is to transform images by applying artistic styles and enhancing visual quality.  
